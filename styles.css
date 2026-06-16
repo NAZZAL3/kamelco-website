@@ -373,6 +373,30 @@ img {
   color: var(--color-accent);
 }
 
+.contact-card--address {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.contact-card--address .contact-card-icon {
+  margin-inline: auto;
+}
+
+.contact-address {
+  font-style: normal;
+}
+
+.contact-address p {
+  margin: 0 0 0.35rem;
+  font-size: 0.9375rem;
+  color: var(--color-text-muted);
+  line-height: 1.55;
+}
+
+.contact-address p:last-child {
+  margin-bottom: 0;
+}
+
 .contact-note {
   font-size: 0.8125rem;
   color: var(--color-text-muted);
@@ -383,7 +407,7 @@ img {
   background: var(--color-bg-alt);
   border-radius: var(--radius-lg);
   border: 1px solid var(--color-border);
-  max-width: 36rem;
+  max-width: 100%;
 }
 
 .contact-summary h2 {
@@ -395,13 +419,20 @@ img {
 
 .contact-summary-list {
   list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem 2rem;
 }
 
 .contact-summary-list li {
   font-size: 0.9375rem;
   color: var(--color-text-muted);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0;
   line-height: 1.6;
+}
+
+.contact-summary-span {
+  grid-column: 1 / -1;
 }
 
 .contact-summary-list a {
@@ -1197,6 +1228,10 @@ img {
   }
 
   .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-summary-list {
     grid-template-columns: 1fr;
   }
 }
