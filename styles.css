@@ -963,7 +963,7 @@ img {
 .testimonial-text {
   font-size: 0.9375rem;
   line-height: 1.65;
-  margin-bottom: 1.25rem;
+  margin-bottom: 0;
   color: var(--color-text-muted);
 }
 
